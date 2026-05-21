@@ -32,7 +32,7 @@ gem "tzinfo-data", platforms: %i[ windows jruby ]
 gem "bootsnap", require: false
 gem "active_storage_validations"
 gem "mini_magick"
-gem 'image_processing', '~> 1.2'
+gem 'image_processing', '~> 2.0'
 gem 'rails-i18n'
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
